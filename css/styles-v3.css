@@ -1,41 +1,41 @@
 /* ============================================================
    Monpsy Africa — Design System v3.0 "Éditorial Bien-être"
    Direction : Premium Wellness Editorial
-   Palette : Deep Forest + Terracotta + Ivory + Sage
+   Palette : Deep Blue + Slate + Cloud + Steel (logo)
    Typography : Fraunces + Manrope + JetBrains Mono
    ============================================================ */
 
 :root {
   /* ── Palette Principale ────────────────────────────────────── */
-  --color-primary: #1a3c34;
-  --color-primary-light: #2d5a4e;
-  --color-primary-dark: #0f2a24;
-  --color-primary-soft: #e8f0ec;
-  --color-primary-muted: #c5d4cc;
-  
-  --color-accent: #c4704a;
-  --color-accent-light: #d98e6a;
-  --color-accent-dark: #a85a38;
-  --color-accent-soft: #fdf0e8;
-  
-  --color-sage: #7a9e7e;
-  --color-sage-light: #a8c4a8;
-  --color-sage-soft: #eef5ee;
-  
+  --color-primary: #1767a8;
+  --color-primary-light: #3b97c9;
+  --color-primary-dark: #0f4c7c;
+  --color-primary-soft: #e8f3fa;
+  --color-primary-muted: #bfdcf0;
+
+  --color-accent: #33566f;
+  --color-accent-light: #52768d;
+  --color-accent-dark: #1f3d4f;
+  --color-accent-soft: #edf3f6;
+
+  --color-sage: #6f9cb5;
+  --color-sage-light: #a9c9dc;
+  --color-sage-soft: #eef5f9;
+
   /* ── Neutres ───────────────────────────────────────────────── */
-  --color-background: #faf7f2;
+  --color-background: #f7f9fb;
   --color-surface: #ffffff;
-  --color-surface-alt: #f5f1ea;
-  --color-surface-warm: #fdf9f4;
-  
-  --color-text: #1c1c1c;
-  --color-text-secondary: #4a4a4a;
-  --color-text-muted: #8a8a8a;
-  --color-text-light: #b8b8b8;
-  
-  --color-border: #e8e2d9;
-  --color-border-light: #f0ebe3;
-  --color-border-dark: #d4cfc4;
+  --color-surface-alt: #eef2f6;
+  --color-surface-warm: #f4f8fb;
+
+  --color-text: #1f2329;
+  --color-text-secondary: #47525e;
+  --color-text-muted: #7d8894;
+  --color-text-light: #b9c2cc;
+
+  --color-border: #e3e9ef;
+  --color-border-light: #eef1f5;
+  --color-border-dark: #cfdae3;
   
   /* ── États ─────────────────────────────────────────────────── */
   --color-success: #3d7a52;
@@ -44,8 +44,8 @@
   --color-warning-light: #fff8e1;
   --color-error: #c0392b;
   --color-error-light: #fdf0ee;
-  --color-info: #2d6a8a;
-  --color-info-light: #e8f4f8;
+  --color-info: #1a6ea8;
+  --color-info-light: #eaf3f9;
   
   /* ── Typographie ───────────────────────────────────────────── */
   --font-display: "Fraunces", "Georgia", serif;
@@ -92,13 +92,13 @@
   --radius-full: 9999px;
   
   /* ── Ombres Sophistiquées ──────────────────────────────────── */
-  --shadow-xs: 0 1px 2px rgba(26, 60, 52, 0.04);
-  --shadow-sm: 0 1px 3px rgba(26, 60, 52, 0.06), 0 1px 2px rgba(26, 60, 52, 0.04);
-  --shadow-md: 0 4px 6px rgba(26, 60, 52, 0.07), 0 2px 4px rgba(26, 60, 52, 0.04);
-  --shadow-lg: 0 10px 15px rgba(26, 60, 52, 0.08), 0 4px 6px rgba(26, 60, 52, 0.04);
-  --shadow-xl: 0 20px 25px rgba(26, 60, 52, 0.1), 0 8px 10px rgba(26, 60, 52, 0.04);
-  --shadow-2xl: 0 25px 50px rgba(26, 60, 52, 0.12), 0 12px 24px rgba(26, 60, 52, 0.06);
-  --shadow-inner: inset 0 2px 4px rgba(26, 60, 52, 0.06);
+  --shadow-xs: 0 1px 2px rgba(15, 76, 124,0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 76, 124,0.06), 0 1px 2px rgba(15, 76, 124,0.04);
+  --shadow-md: 0 4px 6px rgba(15, 76, 124,0.07), 0 2px 4px rgba(15, 76, 124,0.04);
+  --shadow-lg: 0 10px 15px rgba(15, 76, 124,0.08), 0 4px 6px rgba(15, 76, 124,0.04);
+  --shadow-xl: 0 20px 25px rgba(15, 76, 124,0.1), 0 8px 10px rgba(15, 76, 124,0.04);
+  --shadow-2xl: 0 25px 50px rgba(15, 76, 124,0.12), 0 12px 24px rgba(15, 76, 124,0.06);
+  --shadow-inner: inset 0 2px 4px rgba(15, 76, 124,0.06);
   
   /* ── Transitions ───────────────────────────────────────────── */
   --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -348,7 +348,7 @@ input, textarea, select {
   left: 0;
   right: 0;
   z-index: var(--z-sticky);
-  background: rgba(250, 247, 242, 0.85);
+  background: rgba(247, 249, 251, 0.85);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-bottom: 1px solid transparent;
@@ -356,7 +356,7 @@ input, textarea, select {
 }
 
 .site-header.scrolled {
-  background: rgba(250, 247, 242, 0.95);
+  background: rgba(247, 249, 251, 0.95);
   border-bottom-color: var(--color-border-light);
   box-shadow: var(--shadow-sm);
 }
@@ -562,7 +562,7 @@ input, textarea, select {
   right: -20%;
   width: 800px;
   height: 800px;
-  background: radial-gradient(circle, rgba(196, 112, 74, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(51, 86, 111, 0.08) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -574,7 +574,7 @@ input, textarea, select {
   left: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(26, 60, 52, 0.05) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(15, 76, 124,0.05) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -717,7 +717,7 @@ input, textarea, select {
 .hero-image-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(26, 60, 52, 0.1) 0%, transparent 50%, rgba(196, 112, 74, 0.1) 100%);
+  background: linear-gradient(135deg, rgba(15, 76, 124,0.1) 0%, transparent 50%, rgba(51, 86, 111, 0.1) 100%);
   border-radius: var(--radius-3xl);
   pointer-events: none;
 }
@@ -1141,7 +1141,7 @@ input, textarea, select {
 .form-textarea:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(26, 60, 52, 0.1);
+  box-shadow: 0 0 0 3px rgba(15, 76, 124,0.1);
 }
 
 .form-input::placeholder,
@@ -1564,7 +1564,7 @@ input, textarea, select {
   left: 0;
   right: 0;
   z-index: var(--z-sticky);
-  background: rgba(250, 247, 242, 0.85);
+  background: rgba(247, 249, 251, 0.85);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-bottom: 1px solid transparent;
@@ -1572,7 +1572,7 @@ input, textarea, select {
 }
 
 .site-header.scrolled {
-  background: rgba(250, 247, 242, 0.95);
+  background: rgba(247, 249, 251, 0.95);
   border-bottom-color: var(--color-border-light);
   box-shadow: var(--shadow-sm);
 }
@@ -1598,9 +1598,14 @@ input, textarea, select {
   text-decoration: none;
 }
 
+.header-bar .logo {
+  flex: none;
+}
+
 .logo-img {
   height: 88px;
   width: auto;
+  max-width: none;
   object-fit: contain;
   display: block;
   flex: none;
@@ -1689,9 +1694,15 @@ input, textarea, select {
 
 .mobile-nav {
   display: none;
+  position: static;
+  top: auto;
+  bottom: auto;
+  left: auto;
+  right: auto;
   gap: var(--space-1);
   padding: var(--space-6) 0 var(--space-8);
   border-top: 1px solid var(--color-border-light);
+  background: var(--color-background);
   max-width: var(--container-max);
   margin: 0 auto;
   padding-left: var(--container-padding);
@@ -1824,7 +1835,7 @@ input, textarea, select {
   right: -20%;
   width: 800px;
   height: 800px;
-  background: radial-gradient(circle, rgba(196, 112, 74, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(51, 86, 111, 0.08) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -1836,7 +1847,7 @@ input, textarea, select {
   left: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(26, 60, 52, 0.05) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(15, 76, 124,0.05) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -2292,7 +2303,7 @@ main > .page:first-child {
 
 /* Tone colors for topics */
 .tone-sky { background: var(--color-primary-soft); }
-.tone-lilac { background: #f3e8f7; }
+.tone-lilac { background: #e9f0f5; }
 .tone-sand { background: var(--color-surface-alt); }
 .tone-rose { background: var(--color-accent-soft); }
 .tone-gold { background: var(--color-warning-light); }
@@ -2549,7 +2560,7 @@ main > .page:first-child {
 .input:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(26, 60, 52, 0.1);
+  box-shadow: 0 0 0 3px rgba(15, 76, 124,0.1);
 }
 
 .search {
@@ -3412,6 +3423,12 @@ legend {
   }
 }
 
+@media (max-width: 1179.98px) {
+  .header-cta {
+    display: none;
+  }
+}
+
 @media (min-width: 1180px) {
   .nav {
     display: flex;
@@ -3461,7 +3478,7 @@ body.modal-open .sheet {
 
 /* Header scroll state — app.js toggles body.is-scrolled */
 body.is-scrolled .site-header {
-  background: rgba(250, 247, 242, 0.95);
+  background: rgba(247, 249, 251, 0.95);
   border-bottom-color: var(--color-border-light);
   box-shadow: var(--shadow-sm);
 }
