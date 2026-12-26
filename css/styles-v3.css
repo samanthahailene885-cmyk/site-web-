@@ -1603,7 +1603,7 @@ input, textarea, select {
 }
 
 .logo-img {
-  height: 88px;
+  height: 64px;
   width: auto;
   max-width: none;
   object-fit: contain;
@@ -3485,7 +3485,7 @@ body.is-scrolled .site-header {
 
 @media (max-width: 768px) {
   .logo-img {
-    height: 72px;
+    height: 56px;
   }
   
   .header-cal {
@@ -3657,7 +3657,7 @@ body.is-scrolled .site-header {
   }
   
   .logo-img {
-    height: 64px;
+    height: 48px;
   }
   
   .header-cal {
