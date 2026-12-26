@@ -53,7 +53,7 @@
     deuil: 'tone-cloud',
   };
 
-  const MARK = '<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1a3c34"/><path d="M28.8 14.9c-2.2-1.7-5.1-1-6.8 1.2-1.7-2.2-4.6-2.9-6.8-1.2-2.6 2-2.5 5.5-.3 7.9l7.1 7 7.1-7c2.2-2.4 2.3-5.9-.3-7.9Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/><path d="M11 31l4.4-1.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><circle cx="32.5" cy="11.5" r="2.5" fill="#c4704a"/></svg>';
+  const MARK = '<img class="logo-img" src="assets/Logo.png" width="104" height="104" alt="" aria-hidden="true" />';
 
   const header = document.getElementById('header');
   const main = document.getElementById('main');
@@ -143,7 +143,7 @@
   }
 
   function logo(onDark) {
-    return `<a class="logo${onDark ? ' on-dark' : ''}" href="#accueil" aria-label="Monpsy Africa, accueil">${MARK}<span class="word">Monpsy <em>Africa</em></span></a>`;
+    return `<a class="logo${onDark ? ' on-dark' : ''}" href="#accueil" aria-label="Monpsy Africa, accueil">${MARK}</a>`;
   }
 
   function heading(label, title, desc, link, action, center) {
