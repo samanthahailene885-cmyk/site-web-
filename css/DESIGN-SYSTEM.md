@@ -6,22 +6,22 @@ Une refonte complète inspirée des meilleures marques wellness haut de gamme (A
 
 ## Palette de Couleurs
 
-### Principale
-- **Deep Forest** `#1a3c34` — Vert forêt profond, apaisant et sophistiqué
-- **Terracotta** `#c4704a` — Terre cuite chaude, humaine et accessible
-- **Ivory** `#faf7f2` — Fond crème chaud, accueillant
-- **Sage** `#7a9e7e` — Vert sauge, naturel et calmant
+### Principale (alignée sur le logo)
+- **Deep Blue** `#1767a8` — Bleu profond issu du logo, apaisant et professionnel
+- **Slate Blue** `#33566f` — Bleu ardoise sombre, accent discret
+- **Cloud** `#f7f9fb` — Fond blanc bleuté, frais et épuré
+- **Steel** `#6f9cb5` — Bleu acier doux, naturel et calmant
 
 ### Neutres
-- **Charcoal** `#1c1c1c` — Texte principal (plus doux que noir pur)
-- **Stone** `#4a4a4a` — Texte secondaire
-- **Warm Gray** `#8a8a8a` — Texte atténué
+- **Charcoal** `#1f2329` — Texte principal (proche du gris du logo)
+- **Slate** `#47525e` — Texte secondaire
+- **Cool Gray** `#7d8894` — Texte atténué
 
 ### États
 - **Success** `#3d7a52` — Vert succès
 - **Warning** `#b8860b` — Or attention
 - **Error** `#c0392b` — Rouge erreur
-- **Info** `#2d6a8a` — Bleu information
+- **Info** `#1a6ea8` — Bleu information
 
 ## Typographie
 
@@ -115,7 +115,7 @@ Courbes de Bézier pour animations fluides :
 
 ### Boutons
 - **Style** : Pilule (border-radius: full), ombre portée, hover avec élévation
-- **Variantes** : Primary (vert), Accent (terracotta), Secondary (outline), Ghost
+- **Variantes** : Primary (bleu), Accent (ardoise), Secondary (outline), Ghost
 - **Tailles** : sm, base, lg
 - **États** : hover, active, disabled, loading
 
