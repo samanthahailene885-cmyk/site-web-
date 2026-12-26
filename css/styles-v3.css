@@ -1599,10 +1599,10 @@ input, textarea, select {
 }
 
 .logo-img {
-  width: 104px;
-  height: 104px;
+  height: 88px;
+  width: auto;
   object-fit: contain;
-  border-radius: var(--radius-lg);
+  display: block;
   flex: none;
 }
 
@@ -3467,6 +3467,14 @@ body.is-scrolled .site-header {
 }
 
 @media (max-width: 768px) {
+  .logo-img {
+    height: 72px;
+  }
+  
+  .header-cal {
+    display: none;
+  }
+  
   .hero {
     padding: calc(var(--header-height) + var(--space-6)) 0 var(--space-16);
   }
@@ -3632,8 +3640,11 @@ body.is-scrolled .site-header {
   }
   
   .logo-img {
-    width: 80px;
-    height: 80px;
+    height: 64px;
+  }
+  
+  .header-cal {
+    display: none;
   }
   
   .btn {
