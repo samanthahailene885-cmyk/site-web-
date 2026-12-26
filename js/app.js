@@ -53,7 +53,7 @@
     deuil: 'tone-cloud',
   };
 
-  const MARK = '<img class="logo-img" src="assets/Logo.png" width="104" height="104" alt="" aria-hidden="true" />';
+  const MARK = '<img class="logo-img" src="assets/Logo.png" width="274" height="88" alt="" aria-hidden="true" />';
 
   const header = document.getElementById('header');
   const main = document.getElementById('main');
